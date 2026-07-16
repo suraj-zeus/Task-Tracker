@@ -31,5 +31,4 @@
 ## Improvements Planned
 Following improvements can be done - 
 - Further improvement in styling
-- Implemention for editing/updating task description
 
