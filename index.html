@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+    <title>Task Manager</title>
+</head>
+
+<body class=" px-4 pt-4">
+
+
+
+
+   <main>
+     <section class="new-task w-full flex flex-col items-center gap-4 my-4 mb-4 ">
+
+        <h1 class="text-center font-bold text-3xl">Task Manager</h1>
+        <form action="" class="flex flex-col gap-4 px-4 py-4 rounded-2xl shadow-xl md:min-w-120" id="new-task-form">
+
+            <div class="flex items-center justify-between w-fullgap-4">
+                <label for="task-title">Title</label>
+                <input class="shadow-md px-4 py-2 rounded-md " type="text" name="task-title" id="task-title"
+                    placeholder="Enter task title" />
+            </div>
+
+            <div class="flex items-center justify-between gap-4">
+                <label for="task-desc">Description</label>
+                <input class="shadow-md px-4 py-2 rounded-md" type="text" name="task-desc" id="task-desc"
+                    placeholder="Enter task description" />
+            </div>
+
+            <div class="flex items-center justify-between gap-4">
+                <label for="task-priority">Priority</label>
+                <input class="shadow-md px-4 py-2 rounded-md" type="number" min="0" max="10" name="task-priority"
+                    id="task-priority" placeholder="1 to 10" />
+            </div>
+
+            <p class="text-xs text-center">Note : Higher value means higher priority</p>
+
+
+            <div>
+                <button type="submit"
+                    class="bg-green-500 px-4 py-2 shadow-md cursor-pointer rounded-md active:bg-blue-800 w-full ">
+                    Add
+                </button>
+            </div>
+        </form>
+    </section>
+
+
+
+
+    <section class="main flex flex-col mx-4 max-w-[95%] mx-auto py-4">
+
+        <div class="flex flex-col gap-4 w-full py-4 px-4">
+
+            <div class="flex flex-col gap-4 md:gap-8">
+                <h1 class="text-center font-3xl font-bold text-2xl">Pending Tasks</h1>
+                <div
+                    class="list-pending-tasks  flex flex-col md:flex-row gap-4 md:justify-around md:gap-y-8 w-full px-4 flex-wrap ">
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-4 md:gap-8 ">
+                <h1 class="text-center font-3xl font-bold text-2xl">Completed Tasks</h1>
+                <div
+                    class="list-completed-tasks flex flex-col md:flex-row md:justify-around md:gap-y-8 gap-4 w-full px-4 flex-wrap">
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    </main>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
